@@ -232,11 +232,11 @@ X52.0
 G00 X100.0 Z100.0 M09
 M05
 M30`},
-{id:'albero',gr:'Esempi',t:'Albero test, pagina 74',g:{D:55,L:70,f:0},d:'Il programma del capitolo 18: due passate di sgrossatura, poi la finitura a diametro 48.',dis:[[0,48],[-40,48],[-40,55],[-65,55]],p:`O1001 (ALBERO TEST)
-G21 G40 G99
+{id:'albero',gr:'Esempi',t:'Albero test, pagina 74',g:{D:55,L:70,f:0},d:'Il programma del capitolo 18: due passate di sgrossatura, poi la finitura a diametro 48.',dis:[[0,48],[-40,48],[-40,55],[-65,55]],p:`O1001 (ALBERO TEST, GREZZO DIAMETRO 55)
+G18 G21 G40 G99
 G54
 T0101 (SGROSSATURA)
-G97 S1200 M03
+G97 S1000 M03
 G00 X52.0 Z2.0 M08
 G01 Z-40.0 F0.25
 X56.0
@@ -246,7 +246,8 @@ G01 Z-40.0
 X52.0
 G00 X100.0 Z100.0 M09
 T0202 (FINITURA)
-G96 S180 M03
+G50 S2500
+G96 S220 M03
 G00 X60.0 Z5.0 M08
 G42 X48.0 Z2.0
 G01 Z-40.0 F0.1
