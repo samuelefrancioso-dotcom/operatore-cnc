@@ -1,5 +1,5 @@
-# Operatore CNC: le animazioni
+# Operatore CNC: simulatore e animazioni
 
-Otto animazioni didattiche gratuite collegate al manuale *Operatore CNC* di Samuele Francioso.
+Un simulatore di tornio (`simulatore/`) e otto animazioni didattiche gratuite, collegati al manuale *Operatore CNC* di Samuele Francioso.
 
 https://samuelefrancioso-dotcom.github.io/operatore-cnc/
